@@ -2,7 +2,7 @@ X(구 트위터) API의 Rate Limit(15분당 150회 요청)을 준수하기 위�
 
 ## 1. 주요 상수
 ```JS
-// contentScript.js 中 CONSTANTS
+// contentScript.js CONSTANTS
 X_RATE_LIMIT            = 150            // 15분당 최대 요청 수
 X_RATE_WINDOW_MINUTES   = 15             // Rate Limit 윈도우(분)
 SAFETY_MARGIN           = 0.8            // 80%만 사용
