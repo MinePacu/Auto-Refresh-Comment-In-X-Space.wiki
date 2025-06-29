@@ -5,3 +5,4 @@
   * [X Rate Limit 보호 로직](https://github.com/MinePacu/Auto-Refresh-Comment-In-X-Space/wiki/%F0%9F%93%8A-X-Rate-Limit-%EB%B3%B4%ED%98%B8-%EB%A1%9C%EC%A7%81)
   * [탭별 독립 상태 관리 로직](https://github.com/MinePacu/Auto-Refresh-Comment-In-X-Space/wiki/%F0%9F%94%96-%ED%83%AD%EB%B3%84-%EB%8F%85%EB%A6%BD-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC-%EB%A1%9C%EC%A7%81)
   * [피드백 및 알림 (Feedback & Notifications) 로직](https://github.com/MinePacu/Auto-Refresh-Comment-In-X-Space/wiki/%F0%9F%93%A3-%ED%94%BC%EB%93%9C%EB%B0%B1-%EB%B0%8F-%EC%95%8C%EB%A6%BC-(Feedback-&-Notifications)-%EB%A1%9C%EC%A7%81)
+  * [오류 처리 (Error Handling) 로직](https://github.com/MinePacu/Auto-Refresh-Comment-In-X-Space/wiki/%F0%9F%9B%A0-%EC%98%A4%EB%A5%98-%EC%B2%98%EB%A6%AC-(Error-Handling)-%EB%A1%9C%EC%A7%81)
