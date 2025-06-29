@@ -19,7 +19,7 @@ chrome.tabs.sendMessage(tabId, { type: 'TAB_ID_UPDATE', payload }, /*…*/)
     );
   });
 ```
-* Content Script 로딩 전·후를 구분해 예외 발생 시 console.debug로 무시
+* Content Script 로딩 전·후를 구분해 예외 발생 시 `console.debug`로 무시
 ### 2.2 Storage 브로드캐스트 중단
 ```JS
 chrome.storage.onChanged.addListener((changes, area) => {
