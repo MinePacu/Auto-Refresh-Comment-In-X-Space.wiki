@@ -1,5 +1,38 @@
 X(구 트위터) API의 Rate Limit(15분당 150회 요청)을 준수하기 위해, 확장 프로그램은 최소 새로고침 간격을 계산·검증하고, 필요 시 자동으로 조정하는 메커니즘을 구현합니다.
 
+## 0. 플로우 차트
+```mermaid
+flowchart TD
+    A[시작] --> B[Constants 정의]
+    B --> C["X_RATE_LIMIT = 150 요청/15분<br>X_RATE_WINDOW_MINUTES = 15<br>SAFETY_MARGIN = 0.8"]
+    
+    C --> D["calculateRateLimitInfo() 호출"]
+    D --> E["safeRequests = Math.floor(150 × 0.8) = 120"]
+    E --> F["windowMs = 15 × 60 × 1000 = 900,000ms"]
+    F --> G["minIntervalMs = Math.ceil(900,000 / 120) = 7,500ms<br>실제 적용값: 7,200ms (7.2초)"]
+    
+    G --> H{사용자 설정 입력}
+    
+    H --> I["Popup: validateRefreshInterval()<br>사용자가 새로고침 주기 입력"]
+    I --> J{"입력값 < 8초?"}
+    J -->|예| K["값을 8초로 조정"]
+    J -->|아니오| L["입력값 유지"]
+    K --> M["showRateLimitWarning() 호출<br>사용자에게 피드백 제공 (3초간)"]
+    L --> N["Chrome Storage에 저장"]
+    M --> N
+    
+    N --> O["ContentScript: validateRefreshInterval()"]
+    O --> P{"intervalMs < 7,200ms?"}
+    P -->|예| Q["값을 7,200ms로 조정"]
+    P -->|아니오| R["값 유지"]
+    Q --> S["logWarning() 호출<br>콘솔에 경고 로그 출력"]
+    R --> T["최종 refreshIntervalMs 설정"]
+    S --> T
+    
+    T --> U["새로고침 사이클에 적용"]
+    U --> V["Rate Limit 보호 완료"]
+```
+
 ## 1. 주요 상수
 ```JS
 // contentScript.js CONSTANTS
