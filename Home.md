@@ -1,5 +1,3 @@
-# Auto-Refresh Comment In X Space
-
 > X(전 트위터) 스페이스의 자동 답글 최신 순 새로고침 확장 프로그램
 
 ## 1. 프로젝트 개요
