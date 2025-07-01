@@ -7,3 +7,4 @@
   * [피드백 및 알림 (Feedback & Notifications) 로직](https://github.com/MinePacu/Auto-Refresh-Comment-In-X-Space/wiki/%F0%9F%93%A3-%ED%94%BC%EB%93%9C%EB%B0%B1-%EB%B0%8F-%EC%95%8C%EB%A6%BC-(Feedback-&-Notifications)-%EB%A1%9C%EC%A7%81)
   * [오류 처리 (Error Handling) 로직](https://github.com/MinePacu/Auto-Refresh-Comment-In-X-Space/wiki/%F0%9F%9B%A0-%EC%98%A4%EB%A5%98-%EC%B2%98%EB%A6%AC-(Error-Handling)-%EB%A1%9C%EC%A7%81)
   * [디버그 및 문제 해결 (Debugging & Troubleshooting)](https://github.com/MinePacu/Auto-Refresh-Comment-In-X-Space/wiki/%F0%9F%90%9B-%EB%94%94%EB%B2%84%EA%B7%B8-%EB%B0%8F-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-(Debugging-&-Troubleshooting))
+  * [🔄업데이트 복구 시스템 (Update Recovery System)]()
